@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+
+}
+
+:root {
+    --primary-color: #1f2b6c;
+    --secondery-color: #159eec;
+    --third-color: #bfd2f8;
+}
+
+.text-main {
+    color: var(--primary-color);
+}
+
+.text-sec {
+    color: var(--secondery-color);
+}
+
+img {
+    vertical-align: middle;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+a,
+ul,
+li,
+button,
+form,
+input,
+div {
+    font-family: "Yeseva One", serif;
+}
+
+.bg-main {
+    background-color: var(--primary-color) !important;
+}
+
+.hero {
+    height: 100vh;
+    background-image: url(./img/imgi_23_hero.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-content {
+    background-color: var(--third-color) !important;
+}
+
+
+/* ====================start book========================== */
+.form {
+    background: linear-gradient(rgba(255, 255, 255, 0.292), rgb(255, 255, 255)), url(./img/imgi_24_book.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* ======================end book============================ */
+
+/* =========================start doctors===================== */
+.circlers span {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background-color: var(--third-color);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* =========================end doctors===================== */
+
+/* ========================start news================= */
+.news .icons span img {
+    width: 20px;
+}
+
+/* ========================end news====================== */
+
+/* =======================start content================== */
+.contact img {
+    width: 40px;
+}
+
+/* =======================end content===================== */
